@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Bento grid</title>
+
+  <style>
+   .container{
+    background-color: rgb(241, 241, 241);
+    width: 900px;
+    height: 800px;
+    display: grid;
+    gap: 20px;
+    margin: 180px;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: 300px 200px 200px;
+    border-radius: 10px;
+   }
+   .flex{
+    grid-row: 1;
+    grid-column: 1;
+    display: flex;
+    height: 700px;
+    width: 200px;
+    flex-direction: column;
+    position: relative;
+    gap: 20px;
+    margin: 20px;
+   }
+   .block-1{
+    background-color: peachpuff;
+    text-align: initial;
+    width: 100%;
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    height: 50%;
+   }
+   #create-post{
+    width: 130px;
+    margin-left: 35px;
+    margin-top: 10px;
+   }
+   #quicker{
+    color: blueviolet;
+   }
+   .block-4{
+    background-color: goldenrod;
+    font-size: 30px;
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    height: 50%;
+    margin-bottom: -20px;
+   } 
+   .block-4 p{
+    margin-top: 20px;
+   }
+   .block-4 img{
+    width: 190px;
+    margin-left: 10px;
+   }
+   .block-2{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row: 1;
+    background-color: mediumorchid;
+    font-size: 35px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 50px;
+    text-align: center;
+    border-radius: 5px;
+   }
+   .small{
+     font-size: 10px;
+   }
+   .block-2 img{
+    width: 250px;
+    margin-left: 50px;
+   }
+   #yellow{
+    color: yellow;
+   }
+   .block-3{
+    background-color: plum;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-align: center;
+   }
+   .block-3 img{
+    height: 250px;
+    width: 170px;
+    margin-left: 30px;
+   }
+   .block-3 > .small{
+    text-align: left;
+    margin: 25px;
+   }
+   .block-5{
+    width: 180px;
+    background-color: white;
+    border-radius: 5px;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    margin-left: 50px;
+    font-size: 20px;
+    font-weight: bold;
+   }
+   .block-5 img{
+    width: 150px;
+    margin-left: 5px;
+   }
+   .block-5 p{
+    margin-left: 15px;
+    text-align: left;
+   }
+   .block-6{
+    background-color: goldenrod;
+    width: 180px;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 20px;
+    border-radius: 5px;
+   }
+   .block-6 img{
+    width: 150px;
+    height: 70px;
+    margin-left: 15px;
+   }
+   .block-6 p{
+    margin-left: 10px;
+   }
+   .block-7{
+    background-color: white;
+    width: 180px;
+    grid-row-start: 3;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    text-align: center;
+    margin-left: 50px;
+    border-radius: 5px;
+   }
+   #percentage{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+   }
+   .block-7 img{
+    width: 150px;
+   }
+   .block-8{
+    background-color: indigo;
+    border-radius: 5px;
+    grid-row-start: 3;
+    grid-column-start: 3;
+    grid-column: span 2;
+    color: white;
+    font-size: 20px;
+    margin-left: 20px;
+   }
+   .block-8 p{
+    margin-top: 50px;
+   }
+   .block-8 img{
+    width: 180px;
+    float: left;
+    margin: 20px;
+   }
+
+   @media(max-width: 780px){
+    .container{
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 200px;
+      height: auto;
+      justify-content: center;
+    }
+    .square{
+      width: 150px;
+      height: auto;
+      font-size: 20px;
+    }
+    .flex{
+      order: 9;
+      height: auto;
+      margin-top: 0px;
+      margin-bottom: 40px;
+    }
+    .block-2{
+      -ms-flex-order: 1;
+      order: 1;
+      width: 170px;
+      height: auto;
+      margin-top: 10px;
+      margin-left: 20px;
+    }
+    #five-stars{
+      width: 120px;
+      margin-left: 10px;
+    }
+    .block-5{
+      -ms-flex-order: 2;
+      order: 2;
+      width: 170px;
+      height: auto;
+      margin-left: 20px;
+    }
+    .block-6{
+      -ms-flex-order: 3;
+      order: 3;
+      width: 170px;
+    }
+    #consistent-schedule{
+      width: 100px;
+    }
+    .block-3{
+      -ms-flex-order: 4;
+      order: 4;
+      width: 170px;
+      height: auto;
+      margin-left: 20px;
+      margin-top: 0;
+    }
+    .block-3 > .small{
+      margin-top:0;
+    }
+    #social-media{
+      width: 150px;
+      height: 140px;
+      margin-left: 8px;
+    }
+    .block-8{
+      -ms-flex-order: 5;
+      order: 5;
+      width: 170px;
+      text-align: center;
+      height: auto;
+      font-size: 22px;
+    }
+    #followers{
+      width: 130px;
+      margin-left: 30px;
+    }
+    .block-7{
+      -ms-flex-order: 6;
+      order: 6;
+      width: 170px;
+      margin-left: 17px;
+      text-align: left;
+      padding-left: 5px;
+    }
+    #percentage{
+      font-size: 30px;
+    }
+    .block-1{
+      -ms-flex-order: 7;
+      order: 7;
+      height: auto;
+      margin-left: 0px;
+    }
+    #create-post{
+      -ms-flex-order: 7;
+      order: 7;
+      width: 120px;
+      margin-left: 10px;
+    }
+    #ai-content{
+      width: 120px;
+    }
+    .block-4{
+      -ms-flex-order: 8;
+      order: 8;
+      margin-left: 0px;
+    }
+   }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="flex">
+      <div class="block-1 square">
+      <p>Create and schedule content <span id="quicker">quicker.</span></p>
+      <img src="./assets/images/illustration-create-post.webp" alt="create post button image" id="create-post">
+    </div>
+      <div class="block-4 square">
+      <p>Write your content using AI.</p>
+      <img src="./assets/images/illustration-ai-content.webp" alt="AI content image" id="ai-content">
+    </div>
+    </div>
+      <div class="block-2 square">
+      <p>Social Media <span id="yellow">10x</span> <span id="faster">faster</span> with AI</p>
+      <img src="./assets/images/illustration-five-stars.webp" alt="five star image" id="five-stars">
+      <p class="small">Over 4000 5-star reviews</p>
+    </div>
+      <div class="block-3 square">
+      <p>Schedule to social media</p>
+      <img src="./assets/images/illustration-schedule-posts.webp" alt="Schedule post image" id="social-media">
+      <p class="small">Optimize post timings to publish content at the perfect time for your audience</p>
+    </div> 
+    <div class="block-5 square">
+      <img src="./assets/images/illustration-multiple-platforms.webp" alt="Multiple platform images">
+      <p>Manage multiple accounts and platforms.</p>
+    </div>
+    <div class="block-6 square">
+      <p>Maintain a consistent posting schedule</p>
+      <img src="./assets/images/illustration-consistent-schedule.webp" alt="consistent schedule image" id="consistent-schedule">
+    </div>
+    <div class="block-7 square">
+      <p><span id="percentage">>56%</span><br>faster audience growth</p>
+      <img src="./assets/images/illustration-audience-growth.webp" alt="animated audience image" >
+    </div>
+    <div class="block-8 square">
+      <img src="./assets/images/illustration-grow-followers.webp" alt="follower growth image" id="followers">
+      <p>Grow followers with non-stop content.</p>
+    </div> 
+  </div> 
+</body>
+</html>
